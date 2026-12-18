@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="item_details_provider.js"></script>
+<script src="live_channel_presenter.js"></script>
+
+<style>
+
+img.ChannelImageStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+}
+
+div.AssetStyle {
+  border-radius: 10px 10px 10px 10px;
+  border: solid;
+  background-color: #ddd;
+  border-color: #00ccff;
+  padding: 10px;
+  word-wrap: break-word;
+  cursor: pointer;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div id="MainDivId">
+<b>Live Channel Details</b>
+<hr>
+<p id="NameId"></p>
+<p id="ChannelIdId"></p>
+<p id="SuperCatNameId"></p>
+<p id="NumberId"></p>
+<hr>
+<p>Primary Category</p>
+<div class="AssetStyle" id="PrimaryCatDivId">
+<p id="PrimaryCatNameId"></p>
+</div>
+<hr>
+<b>Banner</b>
+<p id="BanerCatId"></p>
+<p id="BanerResId"></p>
+<p id="BanerFallbackId"></p>
+<button id="BannerActionButtonId">action</button>
+<hr>
+<b>Dynamic Content</b>
+<p id="DynamicTypeId"></p>
+<p id="DynamicDescId"></p>
+<hr>
+<b>PDT</b>
+<p id="PDTAlbumId"></p>
+<p id="PDTArtistId"></p>
+<hr>
+
+	<table style="width:100%">
+	  <tr>
+		<td>
+			<p>list logo image</p>
+			<img id="listLogoId" src="../loading.gif" class="ChannelImageStyle" style="cursor: pointer;"></img>
+		</td>
+		<td>
+			<p>logo image</p>
+			<img id="colorLogoId" src="../loading.gif"  class="ChannelImageStyle" style="cursor: pointer;"></img>
+		</td>
+	  </tr>
+	</table>
+
+
+</div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,10 @@
+var searchUrl = DEMO_WEB_HOST_URL + "search";
+var searchMainUrl = searchUrl + "?model=0";
+var searchResultsModelUrl = searchUrl + "?model=1";
+var searchFiltersModelUrl = searchUrl + "?model=2";
+var searchRequestForTextUrl = searchUrl + "?make-text=";
+var searchRequestForVoiceUrl = searchUrl + "?make-voice=";
+var searchSelectRequestUrl = searchUrl + "?select=";
+var searchShowDetailsRequestUrl = searchUrl + "?show-details=";
+var searchAddToFavoritesRequestUrl = searchUrl + "?favorite=";
+var searchAddToPresetsRequestUrl = searchUrl + "?preset=";

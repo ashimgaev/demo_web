@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="item_details_provider.js"></script>
+<script src="sports_league_presenter.js"></script>
+
+<style>
+
+img.LogoImageStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div id="MainDivId">
+<b>Sports Legue Details</b>
+<hr>
+<p id="NameId">name</p>
+
+<hr>
+	<table style="width:100%">
+	  <tr>
+		<td>
+			<p>logo on dark</p>
+			<img id="LogoOnDarkId" src="../loading.gif" class="LogoImageStyle" style="cursor: pointer;"></img>
+		</td>
+		<td>
+			<p>logo on white</p>
+			<img id="LogoOnWhiteId" src="../loading.gif"  class="LogoImageStyle" style="cursor: pointer;"></img>
+		</td>
+	  </tr>
+	</table>
+
+
+</div>
+
+</body>
+
+</html>
+

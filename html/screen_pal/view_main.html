@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="provider.js"></script>
+<script src="main.js"></script>
+
+
+</head>
+<body onLoad="Start()">
+
+<div class="MainTableStyle">
+	<button onclick="window.open(document.URL);"> new window </button>
+	<p>
+	<b>Connection Status</b>
+	<div>
+	  <input type="radio" id="connectedId"  onchange="onConnectionChanged('true');" name="connectionGroup" value="true"
+			 checked>
+	  <label for="connectedId">connected</label>
+	</div>
+
+	<div>
+	  <input type="radio" id="disconnectedId"  onchange="onConnectionChanged('false');" name="connectionGroup" value="false">
+	  <label for="disconnectedId">disconnected</label>
+	</div>
+	<hr>
+	
+	<b>Client Status</b>
+	<div>
+		<div>
+		  <input type="checkbox" id="isBackgroundId" name="clientStatusGroup">
+		  <label for="clientStatusGroup">isBackground</label>
+		</div>
+		<div>
+		  <input type="checkbox" id="isLowMemoryId" name="clientStatusGroup">
+		  <label for="clientStatusGroup">isLowMemory</label>
+		</div>
+		<div>
+		  <input type="checkbox" id="isAudioInterruptionId" name="clientStatusGroup">
+		  <label for="clientStatusGroup">isAudioInterruption</label>
+		</div>
+		<div>
+		  <input type="checkbox" id="isPhoneConnectedId" name="clientStatusGroup">
+		  <label for="clientStatusGroup">isPhoneConnected</label>
+		</div>
+	</div>
+	<button id="ClientStatusSubmitId" onclick="onClientStatusSubmitClick();">Submit</button>
+	<hr>
+	<b>Client Info</b>
+	<p>Changes will be applied after restart only!</p>
+
+	<fieldset>
+		<legend style="color:#006400">Server and Credits</legend>
+		<select id="serverSelectId" onchange="onServerChange()"></select>
+		<p>
+		<select id="deviceSelectId" onchange="this.nextElementSibling.value=this.value"></select>
+		<p>
+		<button onclick="onClientInfoCreditsSubmitClick();">Submit</button>
+	</fieldset>
+	
+	<fieldset>
+		<legend style="color:#191970">Capabilities</legend>
+		<div id="CapabilitiesMainDivId"></div>
+		<p>
+		<button onclick="onClientStatusCapabilitiesSubmitClick();">Submit</button>
+	</fieldset>
+
+
+	<hr>
+</div>
+
+</body>
+
+</html>
+

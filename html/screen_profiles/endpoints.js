@@ -1,0 +1,11 @@
+var profilesUrl = DEMO_WEB_HOST_URL + "profiles";
+var profilesMainUrl = profilesUrl + "?model=0";
+var profilesResultsModelUrl = profilesUrl + "?model=1";
+var profilesResetModelUrl = profilesUrl + "?reset=1";
+var profilesMakeModelUrl = profilesUrl + "?make-model=1";
+var profilesSelectRequestUrl = profilesUrl + "?select=";
+var profilesShowDetailsRequestUrl = profilesUrl + "?show-details=";
+var profilesCreateRequestUrl = profilesUrl + "?create=1";
+var profilesLoginRequestUrl = profilesUrl + "?login=1";
+var profilesLogoutRequestUrl = profilesUrl + "?logout=";
+var profilesUpdateRequestUrl = profilesUrl + "?update=";

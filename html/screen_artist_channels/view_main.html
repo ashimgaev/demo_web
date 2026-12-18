@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="artist_channels_provider.js"></script>
+<script src="artist_channels_main.js"></script>
+
+<style>
+
+div.ResultsTableStyle {
+	float: left;
+	left: 80px;
+	top: 0px;
+	position:relative;
+}
+
+
+td.AssetRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	padding: 14px 16px;
+	cursor: pointer;
+}
+
+button.closeStyle {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  cursor: pointer;
+}
+button.closeStyle::before,
+button.closeStyle::after {
+    content: '';
+    width: 1px;
+    height: 100%;
+    background: #333;
+    display: block;
+    transform: rotate(45deg) translateX(0px);
+    position: absolute;
+    left: 50%;
+    top: 0;
+}
+button.closeStyle::after {
+    transform: rotate(-45deg) translateX(0px);
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<div class="ResultsTableStyle">
+	<table id="ResultsTableId"  border="1" style="width:350px; height:150px">
+	</table>
+</div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="cats_provider.js"></script>
+<script src="cats_main.js"></script>
+
+<style>
+
+div.ControlPanelTableStyle {
+	left: 0px;
+	top: 0px;
+	position:relative;
+}
+
+td.ControlPanelRowStyle {
+    border: 1px solid;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	cursor: pointer;
+	font-weight:bold;
+}
+
+
+div.MainFrameStyle {
+	left: 0px;
+	top: 0px;
+	position:relative;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+<form id="myForm">
+
+
+<div class="ControlPanelTableStyle">
+	<table id="ControlPanelTableId" >
+	</table>
+</div>
+
+<div class="MainFrameStyle" >
+	<iframe id="MainFrameId" src="" style="position:relative; width:500px; height:400px" ></iframe>
+</div>
+
+</form>
+</body>
+
+</html>
+

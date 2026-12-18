@@ -1,0 +1,10 @@
+var artistChannelsUrl = DEMO_WEB_HOST_URL + "artistchannels";
+var artistChannelsMainUrl = artistChannelsUrl + "?model=0";
+var artistChannelsResultsModelUrl = artistChannelsUrl + "?model=1";
+var artistChannelsResetModelUrl = artistChannelsUrl + "?reset=1";
+var artistChannelsMakeModelUrl = artistChannelsUrl + "?make-model=1";
+var artistChannelsSelectRequestUrl = artistChannelsUrl + "?select=";
+var artistChannelsRemoveRequestUrl = artistChannelsUrl + "?remove=";
+var artistChannelsShowDetailsRequestUrl = artistChannelsUrl + "?show-details=";
+var artistChannelsAddToFavoritesRequestUrl = artistChannelsUrl + "?favorite=";
+var artistChannelsAddToPresetsRequestUrl = artistChannelsUrl + "?preset=";

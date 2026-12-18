@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="npl_provider.js"></script>
+<script src="pxp_presenter.js"></script>
+
+<style>
+
+div.AssetStyle {
+  border-radius: 10px 10px 10px 10px;
+  float: left;
+  border: solid;
+  background-color: #ddd;
+  border-color: #00ccff;
+  position:relative;
+  width: 200px;
+  padding: 10px;
+  margin-left: 10px;
+  word-wrap: break-word;
+}
+
+img.LogoStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+	position:relative;
+}
+
+div.PlayerControlsStyle {
+	position:relative;
+}
+
+div.PlayerControlButtonStyle {
+	height:50px; 
+	width:50px; 
+	float: left;
+}
+
+<style>
+
+div.AssetStyle {
+  border-radius: 10px 10px 10px 10px;
+  float: left;
+  border: solid;
+  background-color: #ddd;
+  border-color: #00ccff;
+  position:relative;
+  width: 200px;
+  padding: 10px;
+  margin-left: 10px
+}
+
+img.LogoStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+	position:relative;
+}
+
+div.PlayerControlsStyle {
+	position:relative;
+}
+
+div.PlayerControlButtonStyle {
+	height:50px; 
+	width:50px; 
+	float: left;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+
+<div id="MainDivId">
+<b>PxP Presenter</b>
+
+<div class="PlayerControlsStyle">
+<button id="BtnPrevChId" class="PlayerControlButtonStyle">Prev Ch</button>
+<button id="BtnNextChId" class="PlayerControlButtonStyle">Next Ch</button>
+<button id="BtnSkipBackId" class="PlayerControlButtonStyle">Skip bwd</button>
+<button id="BtnPlayPauseId" class="PlayerControlButtonStyle">Play</button>
+<button id="BtnSkipNextId" class="PlayerControlButtonStyle">Skip fwd</button>
+<button id="BtnGoToLiveId" class="PlayerControlButtonStyle">Go To live</button>
+</div>
+
+<p></p>
+
+<div class="AssetStyle" id="ChannelItemDivId">
+<img id="ChannelLogoId" class="LogoStyle" ></img>
+<p></p>
+<b id="ChannelItemId"></b>
+</div>
+
+<div class="AssetStyle" id="EventItemDivId">
+</div>
+
+<div class="AssetStyle" id="DelayedEventItemDivId">
+</div>
+
+<div class="AssetStyle" id="HomeTeamItemDivId">
+	<b id="HomeTeamItemId"></b>
+</div>
+
+<div class="AssetStyle" id="AwayTeamItemDivId">
+	<b id="AwayTeamItemId"></b>
+</div>
+
+
+<div class="AssetStyle" id="LeagueItemDivId">
+	<b id="LeagueItemId"></b>
+</div>
+
+<div class="AssetStyle" id="ContextaulLinkDivId">
+	<p id="ContextaulLinkActionId"> </p>
+	<button id="ContextaulLinkBtnId"></button>
+</div>
+
+
+</div>
+
+</body>
+
+</html>
+

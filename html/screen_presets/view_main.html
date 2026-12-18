@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="presets_provider.js"></script>
+<script src="presets_main.js"></script>
+
+<style>
+
+
+th.PresetsDropStyle {
+	height:50px; 
+	width:170px; 
+	border: 1px solid #ccc; 
+	background-color: #dcd;
+	cursor: pointer;
+	font-size: x-small;
+}
+
+button.closeStyle {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  cursor: pointer;
+}
+button.closeStyle::before,
+button.closeStyle::after {
+    content: '';
+    width: 1px;
+    height: 100%;
+    background: #333;
+    display: block;
+    transform: rotate(45deg) translateX(0px);
+    position: absolute;
+    left: 50%;
+    top: 0;
+}
+button.closeStyle::after {
+    transform: rotate(-45deg) translateX(0px);
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<table style="top:10px;">
+   <tr>
+    <th class="PresetsDropStyle" id="preset_slot_0" ondrop="onPresetsDrop(event, 0)" ondragover="allowDrop(event)">
+		<p>slot 1</p>
+	</th>
+    <th class="PresetsDropStyle" id="preset_slot_1" ondrop="onPresetsDrop(event, 1)" ondragover="allowDrop(event)">
+		<p>slot 2</p>
+	</th>
+    <th class="PresetsDropStyle" id="preset_slot_2" ondrop="onPresetsDrop(event, 2)" ondragover="allowDrop(event)">
+		<p>slot 3</p>
+	</th>
+	<th class="PresetsDropStyle" id="preset_slot_3" ondrop="onPresetsDrop(event, 3)" ondragover="allowDrop(event)">
+		<p>slot 4</p>
+	</th>
+	<th class="PresetsDropStyle" id="preset_slot_4" ondrop="onPresetsDrop(event, 4)" ondragover="allowDrop(event)">
+		<p>slot 5</p>
+	</th>
+  </tr>
+</table>
+
+
+</body>
+
+</html>
+

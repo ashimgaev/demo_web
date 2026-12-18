@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="item_details_provider.js"></script>
+<script src="sports_event_presenter.js"></script>
+
+<style>
+
+img.LogoImageStyle {
+	height:100px; 
+	width:100px; 
+	border: 1px solid #ccc; 
+	position:relative;
+}
+
+div.AssetStyle {
+  border-radius: 10px 10px 10px 10px;
+  border: solid;
+  background-color: #ddd;
+  border-color: #00ccff;
+  padding: 10px;
+  word-wrap: break-word;
+  cursor: pointer;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div id="MainDivId">
+<b>Sports Event Details</b>
+<p id="ScoreId"></p>
+<hr>
+<b>Banner</b>
+<p id="BanerCatId"></p>
+<p id="BanerResId"></p>
+<p id="BanerFallbackId"></p>
+<hr>
+<p>Home Team</p>
+<div class="AssetStyle" id="HomeTeamDivId">
+<p id="HomeTeamNameId"></p>
+</div>
+<hr>
+<p>Away Team</p>
+<div class="AssetStyle" id="AwayTeamDivId">
+<p id="AwayTeamNameId"></p>
+</div>
+<hr>
+<b>Dynamic Content</b>
+<p id="DynamicTypeId"></p>
+<p id="DynamicDescId"></p>
+</div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="provider.js"></script>
+<script src="main.js"></script>
+
+<style>
+
+div.ResultsTableStyle {
+	left: 0px;
+	top: 0px;
+	position:relative;
+	padding: 3px 3px;
+}
+
+td.AssetRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	padding: 14px 16px;
+	cursor: pointer;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div class="ResultsTableStyle">
+	<p id="ScreenLabelId"></p>
+	<table id="FieldsTableId"  border="1" style="width:350px; height:150px"></table>
+</div>
+
+
+</body>
+
+</html>
+

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="other_provider.js"></script>
+<script src="other_main.js"></script>
+
+<style>
+
+div.MainTableStyle {
+	left: 60px;
+	top: 0px;
+	position:relative;
+	padding: 14px 16px;
+}
+
+td.AssetRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	padding: 14px 16px;
+}
+</style>
+
+
+</head>
+<body>
+
+<div class="MainTableStyle">
+	<table border="1" style="width:350px; height:350px">
+		<tr>
+			<td>
+				<select id="specCommandInputId">
+				    <option value="0">retune</option>
+					<option value="1">sleep</option>
+					<option value="2">wakeup</option>
+					<option value="3">stop player</option>
+					<option value="4">select source IP</option>
+					<option value="5">select source SAT</option>
+					<option value="6">request account consolidation</option>
+					<option value="7">is account consolidated</option>
+				</select>
+			</td>
+			<td>
+				<button onClick="onSpecialCommandClick()">do</button>
+			</td>
+			<td>
+				<b>launch special command</b>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<input id="tuneToChannelByNumberInputId" type="text" size="40" value="2" style="text-align:right;font-weight:bold"></input>
+			</td>
+			<td>
+				<button onClick="onTuneToChannelByNumberClick()">tune</button>
+			</td>
+			<td>
+				<b>tune to channel by number</b>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<input id="tuneToChannelByIdInputId" type="text" size="40" value="siriushits1" style="text-align:right;font-weight:bold"></input>
+			</td>
+			<td>
+				<button onClick="onTuneToChannelByIdClick()">tune</button>
+			</td>
+			<td>
+				<b>tune to channel by id</b>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<input id="tuneToChannelBySidInputId" type="text" size="40" value="13" style="text-align:right;font-weight:bold"></input>
+			</td>
+			<td>
+				<button onClick="onTuneToChannelBySidClick()">tune</button>
+			</td>
+			<td>
+				<b>tune to channel by sid</b>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<select onchange="this.nextElementSibling.value=this.value">
+				    <option>SF:16722:983652</option>
+					<option>SF:16722:40958</option>
+					<option>SF:16722:124443</option>
+					<option>SF:16722:87349</option>
+					<option>SF:16722:1672951</option>
+					<option>SF:16722:125249</option>
+					<option>SF:16722:34589</option>
+					<option>SF:16722:135252</option>
+					<option>SF:16722:8969</option>
+					<option>SF:16722:4966</option>
+					<option>SF:16722:81499</option>
+					<option>SF:16722:78474</option>
+					<option>SF:16722:269367</option>
+					<option>SF:16722:157315</option>
+					<option>SF:16722:82359</option>
+					<option>SF:16722:4555</option>
+					<option>SF:16722:13054</option>
+					<option>SF:16722:170782</option>
+					<option>SF:16722:216975</option>
+					<option>SF:16722:127399</option>
+					<option>SF:16722:10164</option>
+					<option>SF:16722:126646</option>
+					<option>SF:16722:59097</option>
+					<option>SF:16722:163358</option>
+				</select>
+				<input id="tuneToARByIdInputId" type="text" size="40" value="SF:16722:983652" style="text-align:right;font-weight:bold"></input>
+			</td>
+			<td>
+				<button onClick="onTuneToARClick()">tune</button>
+			</td>
+			<td>
+				<b>tune to AR by station</b>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<input id="tuneByNereticLinkInputId" type="text" size="40" value="Api:tune:liveAudio:siriushits1" style="text-align:right;font-weight:bold"></input>
+			</td>
+			<td>
+				<button onClick="onTuneByNeriticLinkClick()">tune</button>
+			</td>
+			<td>
+				<b>tune by neritic link</b>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<select onchange="this.nextElementSibling.value=this.value">
+					<option>AppScreen:screenInfo:icp_common_screen</option>
+				    <option>AppScreen:screenInfo:icp_text_me_screen</option>
+				    <option>AppScreen:screenInfo:icp_email_me_screen</option>
+				    <option>AppScreen:clip:welcome</option>
+				    <option>AppScreen:clip:agree_text_me</option>
+				</select>
+				<input id="testScreenLinkInputId" type="text" size="40" value="AppScreen:screenInfo:icp_common_screen" style="text-align:right;font-weight:bold"></input>
+			</td>
+			<td>
+				<button onClick="onTestScreenLinkClick()">test</button>
+			</td>
+			<td>
+				<b>test screen link</b>
+			</td>
+		</tr>
+	</table>
+</div>
+
+</body>
+
+</html>
+

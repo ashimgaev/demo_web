@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="item_details_provider.js"></script>
+<script src="user_message_presenter.js"></script>
+
+<style>
+
+img.LogoStyle {
+	height:100px; 
+	width:100px; 
+	border: 1px solid #ccc; 
+	position:relative;
+}
+
+div.ResultsTableStyle {
+	left: 70px;
+	top: 0px;
+	position:relative;
+	padding: 14px 16px;
+}
+
+td.AssetRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	padding: 14px 16px;
+	cursor: pointer;
+}
+
+button.ButtonStyle {
+	cursor: pointer;
+	position: relative;
+	height: 50px;
+	width: 100px;
+	white-space: normal;
+	word-wrap: break-word;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div id="MainDivId">
+<b>User Message Details</b>
+<hr>
+
+	<table style="width:100%">
+	  <tr>
+		<td>
+			<button id="btn_1Id" class="ButtonStyle"></button>
+		</td>
+		<td>
+			<button id="btn_2Id" class="ButtonStyle"></button>
+		</td>
+		<td>
+			<button id="btn_3Id" class="ButtonStyle"></button>
+		</td>
+		<td>
+			<button id="btn_dismissId" class="ButtonStyle"></button>
+		</td>
+	  </tr>
+	</table>
+
+	<p id="BodyTextId"></p>
+	<p id="TitleTextId"></p>
+	<p id="SubTextId"></p>
+	<p id="DisplayTypeTextId"></p>
+	<p id="MsgTypeTextId"></p>
+
+	<p id="LeftTextId"></p>
+	<p id="RightTextId"></p>
+
+	<table style="width:100%">
+	  <tr>
+		<td>
+			<p>left logo</p>
+			<img id="leftLogoId" class="LogoStyle" style="cursor: pointer;"></img>
+		</td>
+		<td>
+			<p>right logo</p>
+			<img id="rightLogoId" class="LogoStyle" style="cursor: pointer;"></img>
+		</td>
+		<td>
+			<p>icon</p>
+			<img id="iconId" class="LogoStyle" style="cursor: pointer;"></img>
+		</td>
+	  </tr>
+	</table>
+
+
+</div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,9 @@
+var linearTunerUrl = DEMO_WEB_HOST_URL + "lineartuner";
+var linearTunerMainUrl = linearTunerUrl + "?model=0";
+var linearTunerResultsModelUrl = linearTunerUrl + "?model=1";
+var linearTunerResetModelUrl = linearTunerUrl + "?reset=1";
+var linearTunerMakeModelUrl = linearTunerUrl + "?make-model=1";
+var linearTunerSelectRequestUrl = linearTunerUrl + "?select=";
+var linearTunerShowDetailsRequestUrl = linearTunerUrl + "?show-details=";
+var linearTunerAddToFavoritesRequestUrl = linearTunerUrl + "?favorite=";
+var linearTunerAddToPresetsRequestUrl = linearTunerUrl + "?preset=";

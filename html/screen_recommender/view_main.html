@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="recommender_provider.js"></script>
+<script src="recommender_main.js"></script>
+
+<style>
+
+div.ResultsTableStyle {
+	left: 60px;
+	top: 0px;
+	position:relative;
+	padding: 14px 16px;
+}
+
+td.AssetRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	padding: 14px 16px;
+	cursor: pointer;
+}
+
+button.ButtonStyleSelected {
+	border: solid;
+	border-color: #00ccff;
+	border-radius:7px;
+	float: left;
+	position:relative;
+}
+
+button.ButtonStyleUnSelected {
+	border: none;
+	border-color: #00ccff;
+	border-radius:7px;
+	float: left;
+	position:relative;
+}
+
+select.CategoriesListVisibleStyle {
+	visibility: visible ;
+	float: left;
+	position:relative;
+}
+
+select.CategoriesListNotVisibleStyle {
+	visibility: hidden;
+	float: left;
+	position:relative;
+}
+
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<div class="ResultsTableStyle">
+	<button class="ButtonStyleSelected" id="StartUpButtonId" onClick="onStartUpButtonClick()">StartUp</button>
+	<button class="ButtonStyleUnSelected" id="ForYouButtonId" onClick="onForYouButtonClick()">ForYou</button>
+	<button class="ButtonStyleUnSelected" id="RelatedButtonId" onClick="onRelatedButtonClick()">Related</button>
+	<button class="ButtonStyleUnSelected" id="ChannelAODButtonId" onClick="onChannelAODButtonClick()">Channel AOD</button>
+	<button class="ButtonStyleUnSelected" id="ShowAODButtonId" onClick="onShowAODButtonClick()">Show AOD</button>
+	<button class="ButtonStyleUnSelected" id="OtherFeedsButtonId" onClick="onOtherFeedsButtonClick()">OtherFeeds</button>
+	<button class="ButtonStyleUnSelected" id="SpotsLightButtonId" onClick="onSpotsLightButtonClick()">SpotsLight</button>
+	<select id="CategoriesInputId"></select>
+</div>
+
+
+<div class="ResultsTableStyle">
+	<table id="ResultsTableId"  border="1" style="width:350px; height:150px">
+	</table>
+</div>
+
+
+
+</body>
+
+</html>
+

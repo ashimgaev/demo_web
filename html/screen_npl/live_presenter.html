@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="npl_provider.js"></script>
+<script src="live_presenter.js"></script>
+
+<style>
+
+div.AssetStyle {
+  border-radius: 10px 10px 10px 10px;
+  float: left;
+  border: solid;
+  background-color: #ddd;
+  border-color: #00ccff;
+  position:relative;
+  width: 200px;
+  padding: 10px;
+  margin-left: 10px;
+  word-wrap: break-word;
+}
+
+img.LogoStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+	position:relative;
+}
+
+div.PlayerControlsStyle {
+	position:relative;
+}
+
+div.PlayerControlButtonStyle {
+	height:50px; 
+	width:50px; 
+	float: left;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+
+<div id="MainDivId">
+<b id="LivePresenterLablelId">Live Presenter</b>
+
+<div class="PlayerControlsStyle">
+<button id="BtnPrevChId" class="PlayerControlButtonStyle">Prev Ch</button>
+<button id="BtnNextChId" class="PlayerControlButtonStyle">Next Ch</button>
+<button id="BtnSkipBackId" class="PlayerControlButtonStyle">Skip bwd</button>
+<button id="BtnPlayPauseId" class="PlayerControlButtonStyle">Play</button>
+<button id="BtnSkipNextId" class="PlayerControlButtonStyle">Skip fwd</button>
+<button id="BtnGoToLiveId" class="PlayerControlButtonStyle">Go To live</button>
+<button id="BtnSetSongAlertId" class="PlayerControlButtonStyle">Set Song Alert</button>
+<button id="BtnSetArtistAlertId" class="PlayerControlButtonStyle">Set Artist Alert</button>
+</div>
+
+<p></p>
+
+<div class="AssetStyle" id="ChannelItemDivId">
+	<img id="ChannelLogoId" class="LogoStyle" ></img>
+	<p></p>
+	<b id="ChannelItemId"></b>
+</div>
+
+
+
+<div class="AssetStyle" id="ShowItemDivId">
+<b id="ShowItemId"></b>
+</div>
+
+
+<div class="AssetStyle">
+	<img id="AlbumLogoId" class="LogoStyle" ></img>
+	<p></p>
+	<b id="ArtistItemId"></b>
+	<p></p>
+	<b id="SongItemId"></b>
+</div>
+
+<div class="AssetStyle" id="DmcaItemDivId">
+<b id="BwdSkipId"></b>
+<p>
+<b id="FwdSkipId"></b>
+</div>
+
+<div class="AssetStyle" id="ContextaulLinkDivId">
+	<p id="ContextaulLinkActionId"> </p>
+	<button id="ContextaulLinkBtnId"></button>
+</div>
+
+</div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="item_details_provider.js"></script>
+<script src="show_presenter.js"></script>
+
+<style>
+
+img.LogoStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+}
+
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div id="MainDivId">
+<b>Show Details</b>
+<p id="NameId">name</p>
+<p id="guidId"></p>
+<p id="IsMatureId"></p>
+<p id="IsPodcastId"></p>
+<p id="programTypeId"></p>
+<p id="episodeCountId"></p>
+<p id="isFeaturedId"></p>
+<hr>
+<b>Banner</b>
+<p id="BanerCatId"></p>
+<p id="BanerResId"></p>
+<p id="BanerFallbackId"></p>
+<hr>
+<b>Dynamic Content</b>
+<p id="DynamicTypeId"></p>
+<p id="DynamicDescId"></p>
+<hr>
+	<table style="width:100%">
+	  <tr>
+		<td>
+			<p>logo on dark</p>
+			<img id="LogoId" src="../loading.gif" class="LogoStyle" style="cursor: pointer;"></img>
+		</td>
+		<td>
+			<p>bg logo</p>
+			<img id="BgLogoId" src="../loading.gif"  class="LogoStyle" style="cursor: pointer;"></img>
+		</td>
+	  </tr>
+	</table>
+</div>
+
+</body>
+
+</html>
+
+

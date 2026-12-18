@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="item_details_provider.js"></script>
+<script src="profile_presenter.js"></script>
+
+<style>
+
+img.LogoStyle {
+	height:100px; 
+	width:100px; 
+	border: 1px solid #ccc; 
+	position:relative;
+}
+
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div id="MainDivId">
+<b>Profile Details</b>
+<p id="NameId">name</p>
+<p id="GupId">gup</p>
+<p id="IsDefaultId">isDefault</p>
+<p id="IsActiveId">isActive</p>
+<p>logo</p>
+<img id="LogoId" src="../loading.gif"  class="LogoStyle" style="cursor: pointer;"></img>
+
+
+</div>
+
+</body>
+
+</html>
+

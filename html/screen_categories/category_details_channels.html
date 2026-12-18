@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="cats_provider.js"></script>
+<script src="category_details_channels.js"></script>
+
+<style>
+
+
+div.ChannelsTableStyle {
+	left: 0px;
+	top: 0px;
+	position:relative;
+}
+
+td.ChannelRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	cursor: pointer;
+	draggable: true;
+}
+
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+<form id="myForm">
+
+
+<div class="ChannelsTableStyle">
+	<table id="ChannelsTableId"  border="1" style="width:150px; height:150px">
+	</table>
+</div>
+
+
+</form>
+</body>
+
+</html>
+

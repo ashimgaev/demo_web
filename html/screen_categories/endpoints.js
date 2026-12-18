@@ -1,0 +1,9 @@
+var categoriesUrl = DEMO_WEB_HOST_URL + "categories";
+var categoriesMainUrl = categoriesUrl + "?model=0";
+var categoriesResultsModelUrl = categoriesUrl + "?model=1";
+var categoriesResetModelUrl = categoriesUrl + "?reset=1";
+var categoriesMakeModelUrl = categoriesUrl + "?make-model=1";
+var categoriesSelectRequestUrl = categoriesUrl + "?select=";
+var categoriesShowDetailsRequestUrl = categoriesUrl + "?show-details=";
+var categoriesAddToFavoritesRequestUrl = categoriesUrl + "?favorite=";
+var categoriesAddToPresetsRequestUrl = categoriesUrl + "?preset=";

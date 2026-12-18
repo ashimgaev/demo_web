@@ -1,0 +1,11 @@
+var sportsUrl = DEMO_WEB_HOST_URL + "sports";
+var sportsMainUrl = sportsUrl + "?model=0";
+var sportsEventsModelUrl = sportsUrl + "?model=1";
+var sportsTeamsModelUrl = sportsUrl + "?model=2";
+var sportsLeaguesModelUrl = sportsUrl + "?model=3";
+var sportsResetModelUrl = sportsUrl + "?reset=1";
+var sportsMakeModelUrl = sportsUrl + "?make-model=1";
+var sportsSelectRequestUrl = sportsUrl + "?select=";
+var sportsShowDetailsRequestUrl = sportsUrl + "?show-details=";
+var sportsAddToFavoritesRequestUrl = sportsUrl + "?favorite=";
+var sportsAddToPresetsRequestUrl = sportsUrl + "?preset=";

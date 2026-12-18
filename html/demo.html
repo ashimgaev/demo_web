@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="config.js"></script>
+<script src="global_endpoints.js"></script>
+<script src="main_view_provider.js"></script>
+<script src="demo.js"></script>
+
+<style>
+
+.tab {
+  overflow: hidden;
+  border: 1px solid #ccc;
+  background-color: #f1f1f1;
+}
+
+/* Style the buttons that are used to open the tab content */
+.tab button {
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #ddd;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+  background-color: #00ccff;
+}
+
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-top: none;
+}
+
+th.DetailsDropStyle {
+	height:100px; 
+	width:150px; 
+	border: 1px solid #ccc; 
+}
+
+</style>
+
+
+</head>
+<body onLoad="StartMain()">
+
+<div class="tab">
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenNplButtonId')" id="OpenNplButtonId">NowPlaying</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenLinearTunerButtonId')" id="OpenLinearTunerButtonId">LinearTuner</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenRecentsButtonId')" id="OpenRecentsButtonId">Recents</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenCategoriesButtonId')" id="OpenCategoriesButtonId">Categories</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenArtistChannelsButtonId')" id="OpenArtistChannelsButtonId">ArtistChannels</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenFavoritesButtonId')" id="OpenFavoritesButtonId">Favorites</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenSearchButtonId')" id="OpenSearchButtonId">Search</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenRecommenderButtonId')" id="OpenRecommenderButtonId">Recommender</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenProfilesButtonId')" id="OpenProfilesButtonId">Profiles</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenSettingsButtonId')" id="OpenSettingsButtonId">Settings</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenSportsButtonId')" id="OpenSportsButtonId">Sports</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenManageAlertsButtonId')" id="OpenManageAlertsButtonId">Manage Alerts</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenAccountSettingsButtonId')" id="OpenAccountSettingsButtonId">Account Settings</button>
+  <button class="tablinks" onclick="selectActiveScreen(event, 'OpenOtherButtonId')" id="OpenOtherButtonId">Other</button>
+  
+  <!-- Conversion unsupported for now -->
+<!--   <button class="tablinks" id="OpenConversionButtonId">Conversion(Unsupported)</button> -->
+</div>
+
+<p id="HeartBeatLabelId">HeartBeat</p>
+
+<div >
+	<iframe src=""  id="MainFrameId" style="position:relative; width:900px; height:390px" ></iframe>
+</div>
+
+<div>
+<p></p>
+
+<b style="position:fixed; top:55px;left:1300px;">Faults (last 10):</b>
+<textarea id="FaultsInputId" style="resize: none; height:170px; width:270px; position:fixed; top:75px;left:1300px;"></textarea>
+
+<b style="position:fixed; top:55px;left:1600px;">PAL:</b>
+<iframe src="" id="PalFrameId" style="resize: none; height:710px; width:270px; position:fixed; top:75px;left:1600px;" ></iframe>
+
+<b style="position:fixed; top:55px;left:920px;">Service Events (last 50): filter</b>
+<input type="text" class="InputTextStyle" id="EventsFilterInputId" style="width:100px; position:fixed; top:55px;left:1130px;">
+<textarea id="SvcEventsInputId" style="resize: none; height:170px; width:370px; position:fixed; top:75px;left:920px;"></textarea>
+
+<b style="position:fixed; top:260px;left:920px;">Service States (last 50):</b>
+<textarea id="SvcStatesInputId" style="resize: none; height:170px; width:370px; position:fixed; top:280px;left:920px;"></textarea>
+
+<b style="position:fixed; top:260px;left:1300px;">Logger</b>
+<textarea id="LoggerInputId" style="resize: none; height:170px; width:270px; position:fixed; top:280px;left:1300px;"></textarea>
+
+<b style="position:fixed; top:460px;left:920px;">User notifications:</b>
+<iframe src="" id="MessagesFrameId" style="resize: none; height:300px; width:370px; position:fixed; top:480px;left:920px;" ></iframe>
+
+<b style="position:fixed; top:460px;left:1300px;">Dynamic Screens:</b>
+<iframe src="" id="DynamicScreensFrameId" style="resize: none; height:300px; width:270px; position:fixed; top:480px;left:1300px;" ></iframe>
+
+<p>Presets</p>
+<iframe src="screen_presets/view_main.html" id="PresetsFrameId" style="resize: none; height:80px; width:900px; position:relative;" ></iframe>
+
+<p>Utils</p>
+<table style="top:10px;">
+  <tr>
+    <th class="DetailsDropStyle" ondrop="onDetailsDrop(event)" ondragover="allowDrop(event)" style="cursor: pointer;background-color: #ddd;"">
+		<p>Drop</p>
+		<p>To</p>
+		<p>Show Show Details</p>
+	</th>
+    <th class="DetailsDropStyle" ondrop="onFavoritesDrop(event)" ondragover="allowDrop(event)" style="cursor: pointer;background-color: #ddd;"">
+		<p>Drop</p>
+		<p>To</p>
+		<p>Add To Favorites</p>
+	</th>
+  </tr>
+</table>
+
+<div>
+	<iframe src="" id="ItemDetailsFrameId" style="position:relative; width:470px; height:300px" ></iframe>
+</div>
+
+
+</body>
+
+</html>
+

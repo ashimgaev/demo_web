@@ -1,0 +1,9 @@
+var recommenderUrl = DEMO_WEB_HOST_URL + "recommender";
+var recommenderMainUrl = recommenderUrl + "?model=0";
+var recommenderResultsModelUrl = recommenderUrl + "?model=1";
+var recommenderResetModelUrl = recommenderUrl + "?reset=1";
+var recommenderMakeModelUrl = recommenderUrl + "?make-model=";
+var recommenderSelectRequestUrl = recommenderUrl + "?select=";
+var recommenderShowDetailsRequestUrl = recommenderUrl + "?show-details=";
+var recommenderAddToFavoritesRequestUrl = recommenderUrl + "?favorite=";
+var recommenderAddToPresetsRequestUrl = recommenderUrl + "?preset=";

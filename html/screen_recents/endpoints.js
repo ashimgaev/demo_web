@@ -1,0 +1,10 @@
+var recentsUrl = DEMO_WEB_HOST_URL + "recents";
+var recentsMainUrl = recentsUrl + "?model=0";
+var recentsResultsModelUrl = recentsUrl + "?model=1";
+var recentsResetModelUrl = recentsUrl + "?reset=1";
+var recentsMakeModelUrl = recentsUrl + "?make-model=1";
+var recentsSelectRequestUrl = recentsUrl + "?select=";
+var recentsShowDetailsRequestUrl = recentsUrl + "?show-details=";
+var recentsClearHistoryUrl = recentsUrl + "?clear-history=1";
+var recentsAddToFavoritesRequestUrl = recentsUrl + "?favorite=";
+var recentsAddToPresetsRequestUrl = recentsUrl + "?preset=";

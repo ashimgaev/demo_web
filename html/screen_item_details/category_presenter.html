@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="item_details_provider.js"></script>
+<script src="category_presenter.js"></script>
+
+<style>
+
+img.CatImageStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+}
+
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<button onclick="window.open(document.URL);"> new window </button>
+<p>
+
+<div id="MainDivId">
+<b>Category Details</b>
+<hr>
+<p id="NameId">name</p>
+<p id="ShortNameId">shortName</p>
+<p id="KeyId">key</p>
+<p id="GuidId">guid</p>
+<p id="aodCntId">aodCnt</p>
+<hr>
+<b>Dynamic Content</b>
+<p id="DynamicTypeId"></p>
+<p id="DynamicDescId"></p>
+<hr>
+	<table style="width:100%">
+	  <tr>
+		<td>
+			<p>bg image</p>
+			<img id="bgImageId" src="../loading.gif" class="CatImageStyle" style="cursor: pointer;"></img>
+		</td>
+		<td>
+			<p>logo image</p>
+			<img id="logoImageId" src="../loading.gif"  class="CatImageStyle" style="cursor: pointer;"></img>
+		</td>
+	  </tr>
+	</table>
+
+</div>
+
+</body>
+
+</html>
+

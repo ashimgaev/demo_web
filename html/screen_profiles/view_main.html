@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="profiles_provider.js"></script>
+<script src="profiles_main.js"></script>
+
+<style>
+
+div.ResultsTableStyle {
+	left: 80px;
+	top: 0px;
+	position:relative;
+	padding: 30px 16px;
+}
+
+td.AssetRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	padding: 14px 16px;
+	cursor: pointer;
+}
+
+div.ControlsDivStyle {
+	top: 0px;
+	left: 0px;
+	height:50px; 
+	width:50px; 
+	position:fixed;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<dialog id="createDialogId"> 
+  <b>Create Profile</b>
+  <p>name</p>
+  <input type="text" value="user_1@mail.ru" id="CreateNameInputId" size="40">
+  <p>password</p>
+  <input type="text" value="123" id="CreatePasswordInputId" size="40">
+  <button onclick="createProfile(event)">Create</button>
+  <button onclick="createDialogClose(event)">Cancel</button>
+</dialog> 
+
+<dialog id="loginDialogId"> 
+  <b>Login Profile</b>
+  <p>name</p>
+  <input type="text" value="user_1@mail.ru" id="LoginNameInputId" size="40">
+  <p>password</p>
+  <input type="text" value="123" id="LoginPasswordInputId" size="40">
+  <button onclick="loginProfile(event)">Login</button>
+  <button onclick="loginDialogClose(event)">Cancel</button>
+</dialog>
+
+<dialog id="updateDialogId"> 
+  <b>Update Profile</b>
+  <p>name</p>
+  <input type="text" id="UpdateNameInputId" size="40">
+  <p>avatar id</p>
+  <select id="AvatarsInputId">
+  </select>
+  <button onclick="updateProfile(event)">Update</button>
+  <button onclick="updateDialogClose(event)">Cancel</button>
+</dialog> 
+
+<div class="ResultsTableStyle">
+	<table id="ResultsTableId"  border="1" style="width:350px; height:150px">
+	</table>
+</div>
+
+<div class="ResultsTableStyle">
+	<table border="1" style="width:350px; height:150px">
+		<caption>Active Profile</caption>
+		<tr>
+			<td id="ActiveProfileRowId">
+			</td>
+		</tr>
+	</table>
+</div>
+
+<div class="ControlsDivStyle">
+<button onclick="showCreateDialog(event)" style="cursor: pointer;position:relative;">Add</button>
+<button onclick="showLoginDialog(event)" style="cursor: pointer;position:relative;">Login</button>
+</div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="sports_provider.js"></script>
+<script src="sports_main.js"></script>
+
+<style>
+
+div.ResultsTableStyle {
+	left: 70px;
+	top: 0px;
+	position:relative;
+	padding: 14px 16px;
+}
+
+td.AssetRowStyle {
+	width:200px;
+	border-radius:7px;
+	position:relative;
+	top:0px;
+	right-margin:10px;
+	text-align: center;
+	padding: 14px 16px;
+	cursor: pointer;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+<div class="ResultsTableStyle">
+	<p>Live Events</p>
+	<table id="EventsTableId"  border="1" style="width:350px; height:150px">
+	</table>
+	
+	<p>Leagues</p>
+	<table id="LeaguesTableId"  border="1" style="width:350px; height:150px">
+	</table>
+	
+	<p>Teams</p>
+	<table id="TeamsTableId"  border="1" style="width:350px; height:150px">
+	</table>
+</div>
+
+
+</body>
+
+</html>
+

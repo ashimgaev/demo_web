@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="../config.js"></script>
+<script src="../global_endpoints.js"></script>
+<script src="endpoints.js"></script>
+<script src="../logo_utils.js"></script>
+<script src="npl_provider.js"></script>
+<script src="artist_radio_presenter.js"></script>
+
+<style>
+
+div.AssetStyle {
+  border-radius: 10px 10px 10px 10px;
+  float: left;
+  border: solid;
+  background-color: #ddd;
+  border-color: #00ccff;
+  position:relative;
+  width: 200px;
+  padding: 10px;
+  margin-left: 10px;
+  word-wrap: break-word;
+}
+
+img.LogoStyle {
+	height:50px; 
+	width:50px; 
+	border: 1px solid #ccc; 
+	position:relative;
+}
+
+div.PlayerControlsStyle {
+	position:relative;
+}
+
+button.PlayerControlButtonStyle {
+	float: left;
+}
+
+button.PlayerControlAffinityButtonStyle {
+	background-color: #ccc;
+	float: left;
+}
+
+button.PlayerControlAffinityButtonHightLightStyle {
+	background-color: #00ccff;
+	float: left;
+}
+
+</style>
+
+
+</head>
+<body onLoad="Start()">
+
+
+<div id="MainDivId">
+
+<b>Artist Radio Presenter</b>
+<p>
+<progress id="TimeLineId" min="0" max="100" value="0" style="width:700px"> 
+<p>
+
+<div class="PlayerControlsStyle">
+
+<button id="BtnDislikeId" class="PlayerControlAffinityButtonStyle">Dislike</button>
+<button id="BtnLikeId" class="PlayerControlAffinityButtonStyle">Like</button>
+<button id="BtnSkipBackId" >Prev Track</button>
+<button id="BtnPlayPauseId" >Play</button>
+<button id="BtnSkipNextId" >Next track</button>
+</div>
+
+
+
+<p></p>
+
+<div class="AssetStyle" id="ChannelItemDivId">
+<img id="ChannelLogoId" class="LogoStyle" ></img>
+<p></p>
+<b id="ChannelItemId"></b>
+</div>
+
+<p></p>
+
+<div class="AssetStyle">
+<img id="AlbumLogoId" class="LogoStyle" ></img>
+<p></p>
+<b id="ArtistItemId"></b>
+<p></p>
+<b id="SongItemId"></b>
+</div>
+
+<div class="AssetStyle" id="DmcaItemDivId">
+<b id="BwdSkipId"></b>
+<p>
+<b id="FwdSkipId"></b>
+</div>
+
+<div class="AssetStyle" id="ContextaulLinkDivId">
+	<p id="ContextaulLinkActionId"> </p>
+	<button id="ContextaulLinkBtnId"></button>
+</div>
+
+</div>
+
+</body>
+
+</html>
+
